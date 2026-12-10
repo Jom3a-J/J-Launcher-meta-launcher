@@ -38,17 +38,17 @@
         },
         {
             "name": "Java Runtimes",
-            "sha256": "57044819c0e1ef9185c5fcf12c00d4ece88789c70e8065d79a5ca3d2f495960a",
+            "sha256": "f3bf15dd1ced5e67822c61a5ebfa64ed49b1fa92a5c8a33eac7a7bdf8a15013a",
             "uid": "net.minecraft.java"
         },
         {
             "name": "Forge",
-            "sha256": "edc6967c677ff5d6f741b13bcf2b4b08c3369ae53edba0442f84c6dbd70c2b17",
+            "sha256": "325fb760e873da70560ee0ffd027944dec4a72aad2a0898489cbd9f4c7f5e8b2",
             "uid": "net.minecraftforge"
         },
         {
             "name": "NeoForge",
-            "sha256": "792646057ffd32bad491aa574164bbbd1cfee6445823409d9105dc139ab21cfd",
+            "sha256": "3210f2af5a91733f1034f0fee5e43c77fa5608489d49ec59c63e0df52ffd5064",
             "uid": "net.neoforged"
         },
         {
